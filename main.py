@@ -8,9 +8,9 @@ Standard library only.
 import os
 
 LINE = (
-    "Since December 1st I've held your crooked star on an empty water bowl "
-    "while the cat climbed me at 3 a.m. — so at 6 a.m., these needles in "
-    "the presents are my review."
+    "Since December 1st I've held your crooked star, drunk from an empty "
+    "bowl, and had the cat climb me at 3 a.m. — so at 6 a.m., these "
+    "needles in your presents are my one-star review."
 )
 
 
