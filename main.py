@@ -8,8 +8,8 @@ Standard library only.
 import os
 
 LINE = (
-    "Since December 1st I've held your crooked star, drunk from an empty "
-    "bowl, and had the cat climb me at 3 a.m. — so at 6 a.m., these "
+    "Since December 1st I've held your crooked star, gone thirsty in a "
+    "dry stand, and had the cat climb me at 3 a.m. — so at 6 a.m., these "
     "needles in your presents are my one-star review."
 )
 
